@@ -1,0 +1,19 @@
+{
+	"info": {
+		"_postman_id": "f897667f-9e37-447a-abdd-05fb485ff84a",
+		"name": "tp_weather",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "51761863",
+		"_collection_link": "https://arij-noureddine-9668359.postman.co/workspace/Arij-NOUREDDINE's-Workspace~9a310d82-8983-4488-8620-271ad12cd844/collection/51761863-f897667f-9e37-447a-abdd-05fb485ff84a?action=share&source=collection_link&creator=51761863"
+	},
+	"item": [
+		{
+			"name": "fetch",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
